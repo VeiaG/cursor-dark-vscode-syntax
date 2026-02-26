@@ -1,0 +1,21 @@
+{
+    "name": "cursor-dark-vscode-syntax",
+    "displayName": "Cursor Dark + VS Code Dark Modern Syntax",
+    "description": "Cursor Dark UI colors with VS Code Dark Modern syntax highlighting",
+    "version": "0.0.1",
+    "engines": {
+        "vscode": "*"
+    },
+    "categories": [
+        "Themes"
+    ],
+    "contributes": {
+        "themes": [
+            {
+                "label": "Cursor Dark + VS Code Dark Modern Syntax",
+                "uiTheme": "vs-dark",
+                "path": "./themes/cursor-dark-vscode-syntax-color-theme.json"
+            }
+        ]
+    }
+}
